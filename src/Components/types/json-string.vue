@@ -2,7 +2,7 @@
 import { defineComponent, h, ref, onMounted, PropType, VNode } from 'vue';
 
 /** Regular expression to detect URLs for automatic linking. */
-const REG_LINK = /^([hH][tT]{2}[pP]:\/\/|[hH][tT]{2}[pP][sS]:\/\/)(([A-Za-z0-9-~.]+)\.)+([A-Za-z0-9-~.\/])+(#.*)?$/;
+const REG_LINK = /^([hH][tT]{2}[pP]:\/\/|[hH][tT]{2}[pP][sS]:\/\/)(([A-Za-z0-9-~.]+)\.)+([A-Za-z0-9-~.\/])+.*$/;
 
 /**
  * JsonString component renders JSON string values.
